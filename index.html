@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 min-h-screen">
+
+  <!-- Navbar -->
+  <nav class="bg-white shadow-md p-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold text-gray-700">Dashboard</h1>
+    <div class="flex items-center space-x-6">
+      <!-- Notification Icon -->
+      <button class="relative">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-gray-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V4a2 2 0 10-4 0v1.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" />
+        </svg>
+        <span class="absolute -top-1 -right-1 bg-red-500 text-white text-xs px-1 rounded-full">3</span>
+      </button>
+      <!-- Profile -->
+      <div class="bg-blue-500 p-2 rounded-full">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A9.969 9.969 0 0112 15c2.21 0 4.244.72 5.879 1.926M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+        </svg>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <div class="p-6">
+    <!-- Stats Cards -->
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+      
+      <!-- Total Task -->
+      <div class="bg-white shadow rounded-2xl p-4 flex items-center space-x-4">
+        <div class="bg-blue-100 text-blue-600 p-3 rounded-full">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m2 8H7a2 2 0 01-2-2V6a2 2 0 012-2h5l2 2h5a2 2 0 012 2v10a2 2 0 01-2 2z" />
+          </svg>
+        </div>
+        <div>
+          <p class="text-gray-500">Total Task</p>
+          <h2 class="text-2xl font-bold">3</h2>
+          <p class="text-sm text-gray-400">In last month</p>
+        </div>
+      </div>
+
+      <!-- Completed Task -->
+      <div class="bg-white shadow rounded-2xl p-4 flex items-center space-x-4">
+        <div class="bg-green-100 text-green-600 p-3 rounded-full">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
+          </svg>
+        </div>
+        <div>
+          <p class="text-gray-500">Completed</p>
+          <h2 class="text-2xl font-bold">1</h2>
+          <p class="text-sm text-gray-400">In last month</p>
+        </div>
+      </div>
+
+      <!-- In Progress -->
+      <div class="bg-white shadow rounded-2xl p-4 flex items-center space-x-4">
+        <div class="bg-yellow-100 text-yellow-600 p-3 rounded-full">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+        </div>
+        <div>
+          <p class="text-gray-500">In Progress</p>
+          <h2 class="text-2xl font-bold">1</h2>
+          <p class="text-sm text-gray-400">In last month</p>
+        </div>
+      </div>
+
+      <!-- Pending -->
+      <div class="bg-white shadow rounded-2xl p-4 flex items-center space-x-4">
+        <div class="bg-purple-100 text-purple-600 p-3 rounded-full">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-6h6v6m2 4H7a2 2 0 01-2-2V7a2 2 0 012-2h6l2 2h4a2 2 0 012 2v10a2 2 0 01-2 2z" />
+          </svg>
+        </div>
+        <div>
+          <p class="text-gray-500">Pending</p>
+          <h2 class="text-2xl font-bold">1</h2>
+          <p class="text-sm text-gray-400">In last month</p>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Task Table -->
+    <div class="bg-white shadow rounded-2xl mt-8 p-6">
+      <h2 class="text-xl font-bold mb-4">Tasks</h2>
+      <table class="w-full text-left border-collapse">
+        <thead>
+          <tr class="bg-gray-100">
+            <th class="p-3">Task Title</th>
+            <th class="p-3">Priority</th>
+            <th class="p-3">Team</th>
+            <th class="p-3">Created At</th>
+          </tr>
+        </thead>
+        <tbody>
+  <tr class="border-b hover:bg-gray-50">
+    <td class="p-2 text-green-600 font-medium">Test Low Task</td>
+    <td class="p-2 text-blue-500">Low</td>
+    <td class="p-2 flex -space-x-2">
+      <div class="w-8 h-8 flex items-center justify-center rounded-full bg-blue-500 text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A9.953 9.953 0 0112 15c2.21 0 4.245.72 5.879 1.928M15 10a3 3 0 11-6 0 3 3 0 016 0z"/>
+        </svg>
+      </div>
+      <div class="w-8 h-8 flex items-center justify-center rounded-full bg-green-500 text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A9.953 9.953 0 0112 15c2.21 0 4.245.72 5.879 1.928M15 10a3 3 0 11-6 0 3 3 0 016 0z"/>
+        </svg>
+      </div>
+    </td>
+    <td class="p-2 text-gray-500">1 month ago</td>
+  </tr>
+
+  <tr class="border-b hover:bg-gray-50">
+    <td class="p-2 text-yellow-600 font-medium">Test Task</td>
+    <td class="p-2 text-gray-700">Normal</td>
+    <td class="p-2 flex -space-x-2">
+      <div class="w-8 h-8 flex items-center justify-center rounded-full bg-yellow-500 text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A9.953 9.953 0 0112 15c2.21 0 4.245.72 5.879 1.928M15 10a3 3 0 11-6 0 3 3 0 016 0z"/>
+        </svg>
+      </div>
+    </td>
+    <td class="p-2 text-gray-500">8 months ago</td>
+  </tr>
+
+  <tr class="hover:bg-gray-50">
+    <td class="p-2 text-red-600 font-medium">Test Task</td>
+    <td class="p-2 text-red-500">High</td>
+    <td class="p-2 flex -space-x-2">
+      <div class="w-8 h-8 flex items-center justify-center rounded-full bg-red-500 text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A9.953 9.953 0 0112 15c2.21 0 4.245.72 5.879 1.928M15 10a3 3 0 11-6 0 3 3 0 016 0z"/>
+        </svg>
+      </div>
+      <div class="w-8 h-8 flex items-center justify-center rounded-full bg-purple-500 text-white">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5.121 17.804A9.953 9.953 0 0112 15c2.21 0 4.245.72 5.879 1.928M15 10a3 3 0 11-6 0 3 3 0 016 0z"/>
+        </svg>
+      </div>
+    </td>
+    <td class="p-2 text-gray-500">12 months ago</td>
+  </tr>
+</tbody>
+
+      </table>
+    </div>
+
+  </div>
+</body>
+</html>
